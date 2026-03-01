@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Resume Ranking System</title>
+</head>
+<body>
+    <h2>Semantic Resume Ranking System (SBERT)</h2>
+
+    <form action="/rank" method="POST" enctype="multipart/form-data">
+        
+        <label>Upload Multiple Resumes (PDF):</label><br>
+        <input type="file" name="resumes" multiple required><br><br>
+
+        <label>Paste Job Description:</label><br>
+        <textarea name="job_description" rows="10" cols="80" required></textarea><br><br>
+
+        <button type="submit">Rank Candidates</button>
+
+    </form>
+</body>
+</html>
